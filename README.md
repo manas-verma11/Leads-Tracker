@@ -1,19 +1,69 @@
-# Getting Started
-Install the dependencies and run the project
+# Leads Tracker
+
+A lightweight Chrome Extension that allows users to save and manage interesting website URLs directly from their browser.
+
+## Features
+
+- Save website URLs manually.
+- Save the currently active browser tab.
+- Store leads using browser Local Storage.
+- Display saved URLs as clickable links.
+- Delete all saved leads.
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Chrome Extension APIs (Manifest V3)
+- Local Storage
+- Vite
+
+## Project Structure
+
+```text
+Leads-Tracker/
+├── index.html
+├── index.css
+├── index.js
+├── manifest.json
+├── icon.png
+├── package.json
+└── vite.config.js
 ```
+
+## Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/manas-verma11/Leads-Tracker.git
+cd Leads-Tracker
+```
+
+**2. Install dependencies**
+
+```bash
 npm install
-npm start
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+**3. Load the extension in Chrome**
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
+1. Open `chrome://extensions/`.
+2. Enable Developer Mode.
+3. Click **Load unpacked**.
+4. Select the project folder.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+## Usage
 
-Happy Coding!
+- Enter a website URL and click **SAVE INPUT**.
+- Click **SAVE TAB** to save the currently active tab.
+- Click a saved link to open the website.
+- Double-click **DELETE ALL** to remove all saved leads.
+
+## Author
+
+**Manas Verma**
+
+- [GitHub](https://github.com/manas-verma11)
+- [LinkedIn](https://linkedin.com/in/manas-verma-b7444b203)
